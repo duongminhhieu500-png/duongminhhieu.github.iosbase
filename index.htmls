@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Graduation Photoshoot</title>
+
+  <!-- Google Font: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      height: 100vh;
+      background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+    }
+
+    .card {
+      position: relative;
+      background: rgba(255,255,255,0.95);
+      color: #222;
+      padding: 32px;
+      width: 360px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      z-index: 1;
+    }
+
+    .small {
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .name {
+      font-size: 18px;
+      font-weight: 500;
+      font-style: italic;
+      margin-bottom: 18px;
+    }
+
+    .info {
+      display: flex;
+      justify-content: space-between;
+      margin: 20px 0;
+    }
+
+    .info div {
+      font-size: 13px;
+      font-weight: 300;
+    }
+
+    .info b {
+      font-weight: 500;
+    }
+
+    .place {
+      margin-top: 16px;
+      font-size: 13px;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="overlay"></div>
+
+  <div class="card">
+    <p class="small">YOU'RE INVITED TO</p>
+
+    <h1>Graduation<br>Photoshoot</h1>
+
+    <p class="name">Dương Minh Hiếu</p>
+
+    <div class="info">
+      <div>
+        <b>DATE</b><br>
+        08 / 02
+      </div>
+      <div>
+        <b>TIME</b><br>
+        10:00
+      </div>
+      <div>
+        <b>YEAR</b><br>
+        2026
+      </div>
+    </div>
+
+    <p class="place">📍 Trường THCS Xuân Hòa</p>
+  </div>
+</body>
+</html>
